@@ -1,4 +1,4 @@
-# Known Issues
+# Known Installation Issues
 
 ## RMagick Breaks on ImageMagick Updates
 The easy way to fix this is to just reinstall RMagick, like below:
