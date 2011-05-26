@@ -34,8 +34,8 @@ The gems for mysql and rmagick will fail to build if these are not installed.
 ### Ubuntu 10.10
 	sudo apt-get install ruby1.8-dev libzip1 libzip-dev libxml2-dev libxml2 libmysqlclient-dev imagemagick libmagickwand3 libmagick9-dev
 	
-### Backtrack
-	sudo apt-get install ruby1.8-dev libzip1 libzip-dev libxml2-dev libxml2 libmysqlclient-dev imagemagick libmagickwand3 libmagick9-dev
+### Backtrack 5
+	sudo apt-get install ruby1.8-dev libzip1 libzip-dev libxml2-dev libxml2 libmysqlclient-dev imagemagick libmagickcore2 libmagickwand-dev libmagickcore-dev libmagick9-dev
 
 ## Sqlite
 
