@@ -1,4 +1,4 @@
-# Welcome to the nessusdb wiki!
+# Welcome to the risu wiki!
 
 ## IRC
 
