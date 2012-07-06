@@ -1,30 +1,19 @@
 **DRAFT TAKEN FROM AN EMAIL FROM STEVE LODIN**
 
-#1.0       Installation Instructions
+#1.0Installation Instructions
 
-##1.1            Prerequisites
-
+##1.1 Prerequisites
 - Windows Server
-
 - Standard Windows Installation (C:\ Drive)
-
 - New Volume for application and Data (D:\ Drive)
 
- 
-
-1.2            Additional Components
-
--          Ruby 1.9
-
--          MySQL 5.5
-
--          RubyDevKit
-
--          ImageMagick 6.7.1
-
--          RISU 1.4.x
-
--          SQLite DLL
+##1.2 Additional Components
+- Ruby 1.9
+- MySQL 5.5
+- RubyDevKit
+-ImageMagick 6.7.1
+- RISU 1.4.x
+- SQLite DLL
 
 1.3            Installation Steps
 
