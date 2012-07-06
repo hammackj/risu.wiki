@@ -1,14 +1,14 @@
 **DRAFT TAKEN FROM AN EMAIL FROM STEVE LODIN**
 
-1.0       Installation Instructions
+#1.0       Installation Instructions
 
-1.1            Prerequisites
+##1.1            Prerequisites
 
--          Windows Server
+- Windows Server
 
--          Standard Windows Installation (C:\ Drive)
+- Standard Windows Installation (C:\ Drive)
 
--          New Volume for application and Data (D:\ Drive)
+- New Volume for application and Data (D:\ Drive)
 
  
 
