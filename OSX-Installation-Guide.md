@@ -3,9 +3,9 @@
 ## Step 1: System Pre-requirements
 A few system packages need to be installed before we can install the Risu gem. These packages will be managed by [HomeBrew](http://brew.sh). For instructions on how to configure and install Homebrew please visit their [site](http://brew.sh). Make sure brew is working correctly before proceeding. You can also use Macports, but you will be on your own.
 
-  # brew install ghostscript mysql ruby-install chruby
-  # brew tap homebrew/versions
-  # brew install imagemagick@6
+    # brew install ghostscript mysql ruby-install chruby
+    # brew tap homebrew/versions
+    # brew install imagemagick@6
 
 ## Step 2: Configure chruby
 I prefer using chruby for installing and managing my ruby installs. You may also use RVM, but you will be on your own.
